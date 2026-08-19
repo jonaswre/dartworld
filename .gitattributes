@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.jpg binary
+*.onnx binary
+*.pt binary
+*.tar binary
